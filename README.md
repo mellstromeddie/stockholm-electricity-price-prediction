@@ -4,7 +4,7 @@ Every winter the electricity price is a hot topic in Sweden. I wanted to see if 
 
 In this project I built a model that predicts the price for every hour of tomorrow in Stockholm (SE3) based on the weather, the time and the prices from the last days.
 
-**Try the app:** (link coming)
+**Try the app:** https://stockholm-electricity-price-prediction-f6md3bzp4is4wrbrrxy8jt.streamlit.app/
 
 
 ## The question
